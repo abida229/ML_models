@@ -1,0 +1,14 @@
+# Archives
+*.zip
+
+# Data files
+*.csv
+*.sqlite
+*.db
+*.txt
+
+# Extracted data folders
+**/dataset/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
